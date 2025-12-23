@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/DBManager/">
+    <file alias="Main.qml">E:/qttest/DBManager/Main.qml</file>
+  </qresource>
+</RCC>
+

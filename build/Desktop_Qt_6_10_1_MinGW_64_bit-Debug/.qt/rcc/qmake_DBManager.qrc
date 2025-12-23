@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/DBManager">
+    <file alias="qmldir">E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/DBManager/qmldir</file>
+  </qresource>
+</RCC>
+

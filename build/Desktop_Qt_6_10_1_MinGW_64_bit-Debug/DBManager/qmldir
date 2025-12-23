@@ -1,0 +1,6 @@
+module DBManager
+typeinfo appDBManager.qmltypes
+prefer :/DBManager/
+Main 1.0 Main.qml
+depends QtQuick
+

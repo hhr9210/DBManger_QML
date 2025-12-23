@@ -1,0 +1,14 @@
+-rootPath
+E:/qttest/DBManager
+-cmake-output
+-output-file
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/qml_imports/appDBManager_build.cmake
+-importPath
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/DBManager
+-importPath
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-importPath
+D:/Apps/qt/6.10.1/mingw_64/qml
+-qrcFiles
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_DBManager.qrc
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appDBManager_raw_qml_0.qrc

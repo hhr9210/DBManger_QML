@@ -1,0 +1,2319 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 12,
+                            "durationMicroseconds": 188,
+                            "functionName": "title",
+                            "line": 10,
+                            "message": "Cannot convert from QUrl to union of QString, bool"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 37,
+                            "durationMicroseconds": 187,
+                            "functionName": "currentTables",
+                            "line": 74,
+                            "message": "Cannot access value for name tableListModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 3629,
+                            "functionName": "reloadDbObjects",
+                            "line": 510,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "loadStructureFor",
+                            "line": 540,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 476,
+                            "functionName": "enterDataPage",
+                            "line": 558,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 141,
+                            "functionName": "theme",
+                            "line": 11,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 85,
+                            "functionName": "onTriggered",
+                            "line": 21,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 50,
+                            "functionName": "enabled",
+                            "line": 25,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 70,
+                            "functionName": "onTriggered",
+                            "line": 26,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 54,
+                            "functionName": "onTriggered",
+                            "line": 29,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 45,
+                            "functionName": "enabled",
+                            "line": 35,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 74,
+                            "functionName": "onTriggered",
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 57,
+                            "functionName": "enabled",
+                            "line": 40,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 114,
+                            "functionName": "onTriggered",
+                            "line": 41,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 39,
+                            "functionName": "enabled",
+                            "line": 48,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 106,
+                            "functionName": "onTriggered",
+                            "line": 49,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 55,
+                            "functionName": "onTriggered",
+                            "line": 59,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 102,
+                            "functionName": "nameFilters",
+                            "line": 67,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 105,
+                            "functionName": "onAccepted",
+                            "line": 68,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 51,
+                            "functionName": "fileMode",
+                            "line": 84,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 75,
+                            "functionName": "nameFilters",
+                            "line": 85,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 344,
+                            "functionName": "onAccepted",
+                            "line": 86,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 44,
+                            "functionName": "fileMode",
+                            "line": 92,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 70,
+                            "functionName": "nameFilters",
+                            "line": 93,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 159,
+                            "functionName": "onAccepted",
+                            "line": 95,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 51,
+                            "functionName": "fileMode",
+                            "line": 104,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 22,
+                            "durationMicroseconds": 89,
+                            "functionName": "nameFilters",
+                            "line": 105,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 155,
+                            "functionName": "onAccepted",
+                            "line": 107,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 181,
+                            "functionName": "standardButtons",
+                            "line": 117,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 313,
+                            "functionName": "onAccepted",
+                            "line": 145,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 43,
+                            "functionName": "fill",
+                            "line": 120,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 83,
+                            "functionName": "standardButtons",
+                            "line": 160,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 209,
+                            "functionName": "onAccepted",
+                            "line": 174,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 38,
+                            "functionName": "fill",
+                            "line": 163,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 82,
+                            "functionName": "text",
+                            "line": 166,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 82,
+                            "functionName": "standardButtons",
+                            "line": 186,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 215,
+                            "functionName": "onAccepted",
+                            "line": 200,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 33,
+                            "functionName": "fill",
+                            "line": 189,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 69,
+                            "functionName": "standardButtons",
+                            "line": 213,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 167,
+                            "functionName": "onAccepted",
+                            "line": 222,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 34,
+                            "functionName": "fill",
+                            "line": 216,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 154,
+                            "functionName": "text",
+                            "line": 219,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 74,
+                            "functionName": "standardButtons",
+                            "line": 233,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 19,
+                            "durationMicroseconds": 121,
+                            "functionName": "onOpened",
+                            "line": 249,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 363,
+                            "functionName": "onAccepted",
+                            "line": 253,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 44,
+                            "functionName": "fill",
+                            "line": 238,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 109,
+                            "functionName": "text",
+                            "line": 241,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 39,
+                            "functionName": "text",
+                            "line": 245,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 108,
+                            "functionName": "standardButtons",
+                            "line": 263,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 243,
+                            "functionName": "onAccepted",
+                            "line": 274,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 37,
+                            "functionName": "fill",
+                            "line": 268,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 112,
+                            "functionName": "text",
+                            "line": 271,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 40,
+                            "functionName": "standardButtons",
+                            "line": 284,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 41,
+                            "functionName": "fill",
+                            "line": 287,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 96,
+                            "functionName": "alignment",
+                            "line": 294,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 36,
+                            "functionName": "alignment",
+                            "line": 298,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 38,
+                            "functionName": "wrapMode",
+                            "line": 302,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 35,
+                            "functionName": "standardButtons",
+                            "line": 314,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 36,
+                            "functionName": "stats",
+                            "line": 316,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 192,
+                            "functionName": "loadStats",
+                            "line": 318,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 35,
+                            "functionName": "fill",
+                            "line": 323,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 23,
+                            "functionName": "text",
+                            "line": 328,
+                            "message": "Cannot load property path from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 47,
+                            "functionName": "wrapMode",
+                            "line": 329,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 43,
+                            "functionName": "text",
+                            "line": 333,
+                            "message": "Cannot load property size from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 14,
+                            "functionName": "text",
+                            "line": 342,
+                            "message": "Cannot load property tableCount from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 345,
+                            "message": "Cannot load property viewCount from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 348,
+                            "message": "Cannot load property indexCount from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 12,
+                            "functionName": "text",
+                            "line": 351,
+                            "message": "Cannot load property triggerCount from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 44,
+                            "functionName": "currentIndex",
+                            "line": 363,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 28,
+                            "functionName": "fill",
+                            "line": 370,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 14,
+                            "functionName": "model",
+                            "line": 373,
+                            "message": "Cannot load property tables from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 525,
+                            "functionName": "maxRows",
+                            "line": 378,
+                            "message": "Cannot access value for name analysisDialog"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 118,
+                            "functionName": "barHeightRatio",
+                            "line": 384,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 70,
+                            "functionName": "preferredWidth",
+                            "line": 376,
+                            "message": "Cannot access value for name analysisDialog"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 60,
+                            "durationMicroseconds": 47,
+                            "functionName": "preferredWidth",
+                            "line": 387,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 32,
+                            "functionName": "preferredHeight",
+                            "line": 388,
+                            "message": "Cannot access value for name barHeightRatio"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 45,
+                            "functionName": "visible",
+                            "line": 391,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 51,
+                            "durationMicroseconds": 199,
+                            "functionName": "text",
+                            "line": 392,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 168,
+                            "functionName": "text",
+                            "line": 395,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 81,
+                            "durationMicroseconds": 45,
+                            "functionName": "alignment",
+                            "line": 395,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 149,
+                            "functionName": "text",
+                            "line": 396,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 125,
+                            "durationMicroseconds": 39,
+                            "functionName": "elide",
+                            "line": 396,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 187,
+                            "durationMicroseconds": 32,
+                            "functionName": "horizontalAlignment",
+                            "line": 396,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 81,
+                            "durationMicroseconds": 70,
+                            "functionName": "alignment",
+                            "line": 396,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 58,
+                            "functionName": "fill",
+                            "line": 405,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 17,
+                            "functionName": "model",
+                            "line": 408,
+                            "message": "Cannot load property tables from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 55,
+                            "durationMicroseconds": 540,
+                            "functionName": "maxCols",
+                            "line": 413,
+                            "message": "Cannot access value for name analysisDialog"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 63,
+                            "durationMicroseconds": 114,
+                            "functionName": "barHeightRatio",
+                            "line": 419,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 71,
+                            "functionName": "preferredWidth",
+                            "line": 411,
+                            "message": "Cannot access value for name analysisDialog"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 60,
+                            "durationMicroseconds": 48,
+                            "functionName": "preferredWidth",
+                            "line": 422,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 61,
+                            "durationMicroseconds": 33,
+                            "functionName": "preferredHeight",
+                            "line": 423,
+                            "message": "Cannot access value for name barHeightRatio"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 43,
+                            "functionName": "visible",
+                            "line": 426,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 51,
+                            "durationMicroseconds": 177,
+                            "functionName": "text",
+                            "line": 427,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 160,
+                            "functionName": "text",
+                            "line": 430,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 84,
+                            "durationMicroseconds": 43,
+                            "functionName": "alignment",
+                            "line": 430,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 148,
+                            "functionName": "text",
+                            "line": 431,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 125,
+                            "durationMicroseconds": 41,
+                            "functionName": "elide",
+                            "line": 431,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 187,
+                            "durationMicroseconds": 33,
+                            "functionName": "horizontalAlignment",
+                            "line": 431,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 81,
+                            "durationMicroseconds": 34,
+                            "functionName": "alignment",
+                            "line": 431,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
+                            "durationMicroseconds": 486,
+                            "functionName": "width",
+                            "line": 442,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 33,
+                            "durationMicroseconds": 29,
+                            "functionName": "height",
+                            "line": 443,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 18,
+                            "functionName": "tables",
+                            "line": 444,
+                            "message": "Cannot load property tables from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 42,
+                            "durationMicroseconds": 37,
+                            "functionName": "onTablesChanged",
+                            "line": 446,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 538,
+                            "functionName": "onPaint",
+                            "line": 447,
+                            "message": "Cannot load property length from (component in E:/qttest/DBManager/Main.qml)::tables with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 35,
+                            "functionName": "centerIn",
+                            "line": 441,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 59,
+                            "functionName": "right",
+                            "line": 474,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 38,
+                            "durationMicroseconds": 46,
+                            "functionName": "top",
+                            "line": 475,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 41,
+                            "durationMicroseconds": 45,
+                            "functionName": "bottom",
+                            "line": 476,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 17,
+                            "functionName": "model",
+                            "line": 479,
+                            "message": "Cannot load property tables from (component in E:/qttest/DBManager/Main.qml)::stats with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 98,
+                            "functionName": "color",
+                            "line": 483,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 312,
+                            "functionName": "text",
+                            "line": 485,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 29,
+                            "functionName": "target",
+                            "line": 495,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
+                            "durationMicroseconds": 0,
+                            "functionName": "onTableListChanged",
+                            "line": 496,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 34,
+                            "functionName": "fill",
+                            "line": 569,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 223,
+                            "functionName": "onCurrentIndexChanged",
+                            "line": 581,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 62,
+                            "functionName": "currentIndex",
+                            "line": 590,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 29,
+                            "functionName": "fill",
+                            "line": 594,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 26,
+                            "functionName": "fill",
+                            "line": 603,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 124,
+                            "functionName": "model",
+                            "line": 618,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 180,
+                            "functionName": "width",
+                            "line": 620,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 50,
+                            "durationMicroseconds": 46,
+                            "functionName": "highlighted",
+                            "line": 626,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 174,
+                            "functionName": "onClicked",
+                            "line": 630,
+                            "message": "Cannot access value for name structureList"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 97,
+                            "functionName": "text",
+                            "line": 622,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 40,
+                            "functionName": "color",
+                            "line": 623,
+                            "message": "Cannot access value for name highlighted"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 47,
+                            "functionName": "elide",
+                            "line": 624,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 45,
+                            "functionName": "color",
+                            "line": 628,
+                            "message": "Cannot access value for name highlighted"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 60,
+                            "functionName": "acceptedButtons",
+                            "line": 639,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 402,
+                            "functionName": "onClicked",
+                            "line": 640,
+                            "message": "Cannot access value for name structureList"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 36,
+                            "functionName": "fill",
+                            "line": 638,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 50,
+                            "durationMicroseconds": 158,
+                            "functionName": "enabled",
+                            "line": 659,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 92,
+                            "functionName": "onTriggered",
+                            "line": 660,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 88,
+                            "functionName": "onTriggered",
+                            "line": 669,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 50,
+                            "durationMicroseconds": 67,
+                            "functionName": "enabled",
+                            "line": 678,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 167,
+                            "functionName": "onTriggered",
+                            "line": 679,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 50,
+                            "durationMicroseconds": 74,
+                            "functionName": "enabled",
+                            "line": 686,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 128,
+                            "functionName": "onTriggered",
+                            "line": 687,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 33,
+                            "functionName": "fill",
+                            "line": 703,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 248,
+                            "functionName": "text",
+                            "line": 711,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 170,
+                            "functionName": "enabled",
+                            "line": 718,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 114,
+                            "functionName": "onClicked",
+                            "line": 719,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 280,
+                            "functionName": "enabled",
+                            "line": 727,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 125,
+                            "functionName": "onClicked",
+                            "line": 728,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 280,
+                            "functionName": "enabled",
+                            "line": 732,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 74,
+                            "functionName": "onClicked",
+                            "line": 733,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 46,
+                            "durationMicroseconds": 244,
+                            "functionName": "enabled",
+                            "line": 737,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 67,
+                            "functionName": "onClicked",
+                            "line": 738,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 56,
+                            "functionName": "orientation",
+                            "line": 745,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 212,
+                            "functionName": "visible",
+                            "line": 746,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 38,
+                            "functionName": "fill",
+                            "line": 754,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 44,
+                            "functionName": "model",
+                            "line": 771,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 56,
+                            "durationMicroseconds": 76,
+                            "functionName": "width",
+                            "line": 773,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 57,
+                            "durationMicroseconds": 55,
+                            "functionName": "height",
+                            "line": 774,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 56,
+                            "durationMicroseconds": 23,
+                            "functionName": "color",
+                            "line": 775,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 70,
+                            "durationMicroseconds": 68,
+                            "functionName": "acceptedButtons",
+                            "line": 779,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 81,
+                            "functionName": "onClicked",
+                            "line": 780,
+                            "message": "Cannot access value for name columnContextMenu"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 67,
+                            "durationMicroseconds": 31,
+                            "functionName": "fill",
+                            "line": 778,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 67,
+                            "durationMicroseconds": 28,
+                            "functionName": "fill",
+                            "line": 787,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 71,
+                            "durationMicroseconds": 30,
+                            "functionName": "text",
+                            "line": 794,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 90,
+                            "durationMicroseconds": 39,
+                            "functionName": "elide",
+                            "line": 794,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 120,
+                            "functionName": "text",
+                            "line": 796,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 70,
+                            "durationMicroseconds": 56,
+                            "functionName": "visible",
+                            "line": 797,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 68,
+                            "durationMicroseconds": 99,
+                            "functionName": "color",
+                            "line": 798,
+                            "message": "Cannot generate efficient code for internal conversion with incompatible or ambiguous types: QQuickMaterialStyle::primary with type QVariant (adjusted to QVariant) -> QColor stored as QVariant"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 68,
+                            "durationMicroseconds": 39,
+                            "functionName": "elide",
+                            "line": 800,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 78,
+                            "durationMicroseconds": 44,
+                            "functionName": "cursorShape",
+                            "line": 803,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 76,
+                            "durationMicroseconds": 289,
+                            "functionName": "onClicked",
+                            "line": 804,
+                            "message": "Cannot access value for name topTabs"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 79,
+                            "durationMicroseconds": 124,
+                            "functionName": "fill",
+                            "line": 802,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 32,
+                            "functionName": "text",
+                            "line": 812,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 114,
+                            "durationMicroseconds": 41,
+                            "functionName": "elide",
+                            "line": 812,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 32,
+                            "functionName": "text",
+                            "line": 813,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 142,
+                            "durationMicroseconds": 35,
+                            "functionName": "horizontalAlignment",
+                            "line": 813,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 30,
+                            "functionName": "text",
+                            "line": 814,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 137,
+                            "durationMicroseconds": 79,
+                            "functionName": "horizontalAlignment",
+                            "line": 814,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 67,
+                            "durationMicroseconds": 58,
+                            "functionName": "text",
+                            "line": 815,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 153,
+                            "durationMicroseconds": 35,
+                            "functionName": "elide",
+                            "line": 815,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 70,
+                            "functionName": "enabled",
+                            "line": 826,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 177,
+                            "functionName": "onTriggered",
+                            "line": 827,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 64,
+                            "functionName": "enabled",
+                            "line": 835,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 161,
+                            "functionName": "onTriggered",
+                            "line": 836,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 39,
+                            "functionName": "model",
+                            "line": 852,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 30,
+                            "functionName": "fill",
+                            "line": 850,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 58,
+                            "functionName": "width",
+                            "line": 854,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 30,
+                            "functionName": "color",
+                            "line": 856,
+                            "message": "Cannot access value for name index"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 63,
+                            "durationMicroseconds": 31,
+                            "functionName": "fill",
+                            "line": 858,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 61,
+                            "functionName": "text",
+                            "line": 863,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 60,
+                            "durationMicroseconds": 123,
+                            "functionName": "elide",
+                            "line": 865,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 59,
+                            "durationMicroseconds": 467,
+                            "functionName": "text",
+                            "line": 868,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 60,
+                            "durationMicroseconds": 43,
+                            "functionName": "elide",
+                            "line": 875,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 216,
+                            "functionName": "visible",
+                            "line": 888,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 47,
+                            "functionName": "wrapMode",
+                            "line": 894,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 43,
+                            "durationMicroseconds": 328,
+                            "functionName": "text",
+                            "line": 895,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 37,
+                            "functionName": "fill",
+                            "line": 892,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 190,
+                            "functionName": "visible",
+                            "line": 901,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 42,
+                            "functionName": "wrapMode",
+                            "line": 904,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 40,
+                            "functionName": "fill",
+                            "line": 913,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 28,
+                            "functionName": "fill",
+                            "line": 922,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 48,
+                            "functionName": "model",
+                            "line": 936,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 59,
+                            "functionName": "width",
+                            "line": 939,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 222,
+                            "functionName": "highlighted",
+                            "line": 945,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 527,
+                            "functionName": "onClicked",
+                            "line": 949,
+                            "message": "Cannot access value for name window"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 137,
+                            "functionName": "text",
+                            "line": 941,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 28,
+                            "functionName": "color",
+                            "line": 942,
+                            "message": "Cannot access value for name highlighted"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 44,
+                            "functionName": "elide",
+                            "line": 943,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 28,
+                            "functionName": "color",
+                            "line": 947,
+                            "message": "Cannot access value for name highlighted"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 56,
+                            "functionName": "acceptedButtons",
+                            "line": 958,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 163,
+                            "functionName": "onClicked",
+                            "line": 959,
+                            "message": "Cannot access value for name tableContextMenu"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 35,
+                            "functionName": "fill",
+                            "line": 957,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 84,
+                            "functionName": "onTriggered",
+                            "line": 971,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 260,
+                            "functionName": "onTriggered",
+                            "line": 979,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 146,
+                            "functionName": "onTriggered",
+                            "line": 989,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 220,
+                            "functionName": "onTriggered",
+                            "line": 997,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 106,
+                            "functionName": "onTriggered",
+                            "line": 1006,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 101,
+                            "functionName": "onTriggered",
+                            "line": 1013,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 34,
+                            "functionName": "fill",
+                            "line": 1029,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 47,
+                            "durationMicroseconds": 80,
+                            "functionName": "contentWidth",
+                            "line": 1036,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 438,
+                            "functionName": "enabled",
+                            "line": 1048,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 182,
+                            "functionName": "onClicked",
+                            "line": 1049,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 417,
+                            "functionName": "enabled",
+                            "line": 1053,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 185,
+                            "functionName": "onClicked",
+                            "line": 1054,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 523,
+                            "functionName": "enabled",
+                            "line": 1058,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 169,
+                            "functionName": "onClicked",
+                            "line": 1059,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 538,
+                            "functionName": "enabled",
+                            "line": 1063,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 181,
+                            "functionName": "onClicked",
+                            "line": 1064,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 215,
+                            "functionName": "enabled",
+                            "line": 1073,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 113,
+                            "functionName": "onClicked",
+                            "line": 1074,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 242,
+                            "functionName": "enabled",
+                            "line": 1078,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 173,
+                            "functionName": "onClicked",
+                            "line": 1079,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 971,
+                            "functionName": "enabled",
+                            "line": 1086,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 208,
+                            "functionName": "onClicked",
+                            "line": 1087,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 599,
+                            "functionName": "enabled",
+                            "line": 1091,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 175,
+                            "functionName": "onClicked",
+                            "line": 1092,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 700,
+                            "functionName": "enabled",
+                            "line": 1096,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 174,
+                            "functionName": "onClicked",
+                            "line": 1097,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 707,
+                            "functionName": "enabled",
+                            "line": 1101,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 178,
+                            "functionName": "onClicked",
+                            "line": 1102,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 751,
+                            "functionName": "text",
+                            "line": 1106,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 48,
+                            "durationMicroseconds": 94,
+                            "functionName": "model",
+                            "line": 1114,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 54,
+                            "durationMicroseconds": 221,
+                            "functionName": "onActivated",
+                            "line": 1116,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 43,
+                            "functionName": "syncView",
+                            "line": 1123,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 295,
+                            "functionName": "visible",
+                            "line": 1125,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 143,
+                            "functionName": "implicitWidth",
+                            "line": 1127,
+                            "message": "Cannot access value for name browseTableView"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 124,
+                            "functionName": "text",
+                            "line": 1133,
+                            "message": "Cannot access value for name display"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 59,
+                            "durationMicroseconds": 35,
+                            "functionName": "centerIn",
+                            "line": 1132,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 274,
+                            "functionName": "model",
+                            "line": 1146,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 255,
+                            "functionName": "visible",
+                            "line": 1147,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 138,
+                            "functionName": "implicitWidth",
+                            "line": 1153,
+                            "message": "Cannot access value for name browseTableView"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 182,
+                            "functionName": "color",
+                            "line": 1156,
+                            "message": "Cannot access value for name browseTableView"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 123,
+                            "functionName": "text",
+                            "line": 1160,
+                            "message": "Cannot access value for name display"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 48,
+                            "functionName": "elide",
+                            "line": 1161,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 48,
+                            "durationMicroseconds": 258,
+                            "functionName": "width",
+                            "line": 1162,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 62,
+                            "durationMicroseconds": 33,
+                            "functionName": "horizontalAlignment",
+                            "line": 1163,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 259,
+                            "functionName": "visible",
+                            "line": 1164,
+                            "message": "Cannot access value for name window"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 59,
+                            "durationMicroseconds": 33,
+                            "functionName": "centerIn",
+                            "line": 1159,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 55,
+                            "functionName": "acceptedButtons",
+                            "line": 1169,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 52,
+                            "durationMicroseconds": 212,
+                            "functionName": "onClicked",
+                            "line": 1170,
+                            "message": "Cannot access value for name browseTableView"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 58,
+                            "durationMicroseconds": 469,
+                            "functionName": "onDoubleClicked",
+                            "line": 1174,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 36,
+                            "functionName": "fill",
+                            "line": 1168,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 50,
+                            "durationMicroseconds": 380,
+                            "functionName": "visible",
+                            "line": 1187,
+                            "message": "Cannot access value for name window"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 47,
+                            "durationMicroseconds": 157,
+                            "functionName": "text",
+                            "line": 1188,
+                            "message": "Cannot access value for name display"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 59,
+                            "durationMicroseconds": 166,
+                            "functionName": "onVisibleChanged",
+                            "line": 1197,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 60,
+                            "durationMicroseconds": 1081,
+                            "functionName": "onEditingFinished",
+                            "line": 1199,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 55,
+                            "durationMicroseconds": 45,
+                            "functionName": "fill",
+                            "line": 1185,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 58,
+                            "durationMicroseconds": 72,
+                            "functionName": "onTriggered",
+                            "line": 1194,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 42,
+                            "durationMicroseconds": 218,
+                            "functionName": "visible",
+                            "line": 1213,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 52,
+                            "durationMicroseconds": 46,
+                            "functionName": "verticalAlignment",
+                            "line": 1216,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 54,
+                            "durationMicroseconds": 36,
+                            "functionName": "horizontalAlignment",
+                            "line": 1217,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 81,
+                            "functionName": "wrapMode",
+                            "line": 1218,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 31,
+                            "functionName": "fill",
+                            "line": 1227,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 227,
+                            "functionName": "enabled",
+                            "line": 1235,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 199,
+                            "functionName": "onClicked",
+                            "line": 1236,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 192,
+                            "functionName": "enabled",
+                            "line": 1240,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 93,
+                            "functionName": "onClicked",
+                            "line": 1241,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 195,
+                            "functionName": "enabled",
+                            "line": 1245,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 95,
+                            "functionName": "onClicked",
+                            "line": 1246,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 64,
+                            "functionName": "onClicked",
+                            "line": 1250,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 182,
+                            "functionName": "text",
+                            "line": 1254,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 466,
+                            "functionName": "visible",
+                            "line": 1256,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 193,
+                            "functionName": "text",
+                            "line": 1259,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 38,
+                            "durationMicroseconds": 596,
+                            "functionName": "visible",
+                            "line": 1261,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 79,
+                            "functionName": "wrapMode",
+                            "line": 1269,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 354,
+                            "functionName": "model",
+                            "line": 1280,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 301,
+                            "functionName": "visible",
+                            "line": 1281,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 39,
+                            "durationMicroseconds": 135,
+                            "functionName": "text",
+                            "line": 1289,
+                            "message": "Cannot access value for name display"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 40,
+                            "durationMicroseconds": 51,
+                            "functionName": "elide",
+                            "line": 1290,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 37,
+                            "functionName": "centerIn",
+                            "line": 1288,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 34,
+                            "durationMicroseconds": 200,
+                            "functionName": "visible",
+                            "line": 1297,
+                            "message": "Cannot access value for name myBackendModel"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 46,
+                            "functionName": "verticalAlignment",
+                            "line": 1300,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 46,
+                            "durationMicroseconds": 34,
+                            "functionName": "horizontalAlignment",
+                            "line": 1301,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 45,
+                            "functionName": "wrapMode",
+                            "line": 1302,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "E:/qttest/DBManager/Main.qml"
+                }
+            ],
+            "moduleId": "DBManager(appDBManager)"
+        }
+    ]
+}

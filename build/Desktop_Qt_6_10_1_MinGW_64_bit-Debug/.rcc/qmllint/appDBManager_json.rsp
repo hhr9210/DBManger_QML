@@ -1,0 +1,12 @@
+--bare
+-I
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug
+-I
+D:/Apps/qt/6.10.1/mingw_64/qml
+--resource
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/qmake_DBManager.qrc
+--resource
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/.qt/rcc/appDBManager_raw_qml_0.qrc
+E:/qttest/DBManager/Main.qml
+--json
+E:/qttest/DBManager/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/appDBManager_qmllint.json
